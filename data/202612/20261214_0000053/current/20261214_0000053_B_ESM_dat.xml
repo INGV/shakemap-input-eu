@@ -1,4 +1,4 @@
-<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1797258037">
+<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1797299447">
 	<station code="CSMBE" name="CSMBE" netid="7C" source="Urban Seismic Network (RUSN-CAL-INGV)" insttype="" lat="39.2895" lon="16.2642" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.12921248507907" flag="0"/>
@@ -1768,6 +1768,29 @@
 			<psa03 value="0.02458607922792" flag="0"/>
 			<psa10 value="0.0134558951370147" flag="0"/>
 			<psa30 value="0.000483782152359981" flag="0"/>
+		</comp>
+	</station>
+	<station code="VBV" name="VBV" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="38.6779" lon="16.1065" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
+		<comp name="--.HNE" depth="0.0">
+			<acc value="0.0335578103131729" flag="0"/>
+			<vel value="0.0121347860443601" flag="0"/>
+			<psa03 value="0.0416520378889259" flag="0"/>
+			<psa10 value="0.00626758535301992" flag="0"/>
+			<psa30 value="0.000724763689120782" flag="0"/>
+		</comp>
+		<comp name="--.HNN" depth="0.0">
+			<acc value="0.0467342813074367" flag="0"/>
+			<vel value="0.00897456452381688" flag="0"/>
+			<psa03 value="0.0285845758795329" flag="0"/>
+			<psa10 value="0.00857339044504096" flag="0"/>
+			<psa30 value="0.00047874431862822" flag="0"/>
+		</comp>
+		<comp name="--.HNZ" depth="0.0">
+			<acc value="0.0206394042087843" flag="0"/>
+			<vel value="0.00458097592935488" flag="0"/>
+			<psa03 value="0.0137152028357105" flag="0"/>
+			<psa10 value="0.00367796919428358" flag="0"/>
+			<psa30 value="0.000405897461631458" flag="0"/>
 		</comp>
 	</station>
 	<station code="VGG" name="VGG" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="39.9676" lon="16.0511" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
