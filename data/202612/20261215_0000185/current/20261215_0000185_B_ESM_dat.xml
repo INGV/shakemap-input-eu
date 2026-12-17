@@ -1,50 +1,4 @@
-<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1797351636">
-	<station code="KTHA" name="KTHA" netid="GE" source="GEOFON" insttype="" lat="36.2566" lon="23.0621" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HNE" depth="0.0">
-			<acc value="0.00930594696122678" flag="0"/>
-			<vel value="0.00735737234241043" flag="0"/>
-			<psa03 value="0.0232310076902476" flag="0"/>
-			<psa10 value="0.00919709332479577" flag="0"/>
-			<psa30 value="0.000516659799092722" flag="0"/>
-		</comp>
-		<comp name="--.HNN" depth="0.0">
-			<acc value="0.00541174637473781" flag="0"/>
-			<vel value="0.00289297282092715" flag="0"/>
-			<psa03 value="0.0137285110089783" flag="0"/>
-			<psa10 value="0.00440106420515429" flag="0"/>
-			<psa30 value="0.00044724155464138" flag="0"/>
-		</comp>
-		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.0039226104060739" flag="0"/>
-			<vel value="0.00319172848647526" flag="0"/>
-			<psa03 value="0.0105997952833748" flag="0"/>
-			<psa10 value="0.00782173096378928" flag="0"/>
-			<psa30 value="0.000300156576608441" flag="0"/>
-		</comp>
-	</station>
-	<station code="ATEI" name="ATEI" netid="HC" source="Seismological Network of Crete (HC)" insttype="" lat="35.5193" lon="24.0432" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HNE" depth="0.0">
-			<acc value="0.0153652024583645" flag="0"/>
-			<vel value="0.0160307752697366" flag="0"/>
-			<psa03 value="0.0423710334355189" flag="0"/>
-			<psa10 value="0.0205610145663068" flag="0"/>
-			<psa30 value="0.00170699943450168" flag="0"/>
-		</comp>
-		<comp name="--.HNN" depth="0.0">
-			<acc value="0.017210543713478" flag="0"/>
-			<vel value="0.0147257445942369" flag="0"/>
-			<psa03 value="0.0593692506298184" flag="0"/>
-			<psa10 value="0.0176958041351774" flag="0"/>
-			<psa30 value="0.00128739580448717" flag="0"/>
-		</comp>
-		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.0150752609925884" flag="0"/>
-			<vel value="0.0074669316365715" flag="0"/>
-			<psa03 value="0.0449824850772071" flag="0"/>
-			<psa10 value="0.0121079245905815" flag="0"/>
-			<psa30 value="0.000642478967328462" flag="0"/>
-		</comp>
-	</station>
+<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1797472276">
 	<station code="CH01" name="CH01" netid="HI" source="ITSAK Strong Motion Network" insttype="" lat="35.517" lon="24.0208" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.018650782396618" flag="0"/>
@@ -91,7 +45,7 @@
 			<psa30 value="0.00145461719458358" flag="0"/>
 		</comp>
 	</station>
-	<station code="KIS1" name="KIS1" netid="HI" source="ITSAK Strong Motion Network" insttype="" lat="35.493933" lon="23.658993" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="KIS1" name="KIS1" netid="HI" source="ITSAK Strong Motion Network" insttype="" lat="35.493933" lon="23.658993" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.0468445561953904" flag="0"/>
 			<vel value="0.0306647248983741" flag="0"/>
@@ -160,27 +114,50 @@
 			<psa30 value="0.0012066075359942" flag="0"/>
 		</comp>
 	</station>
-	<station code="KTHA" name="KTHA" netid="HL" source="National Observatory of Athens Seismic Network" insttype="" lat="36.2566" lon="23.0621" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="KTHA" name="KTHA" netid="GE" source="GEOFON" insttype="" lat="36.2566" lon="23.0621" esm:processing="discarded" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="0.00911712257803734" flag="0"/>
-			<vel value="0.00720808594520302" flag="0"/>
-			<psa03 value="0.0227596379226472" flag="0"/>
-			<psa10 value="0.00901047346214575" flag="0"/>
-			<psa30 value="0.000506176135851483" flag="0"/>
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="0.00530193813324891" flag="0"/>
-			<vel value="0.00283427231352378" flag="0"/>
-			<psa03 value="0.0134499482847316" flag="0"/>
-			<psa10 value="0.0043117651645311" flag="0"/>
-			<psa30 value="0.000438166161774476" flag="0"/>
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.00384301780861998" flag="0"/>
-			<vel value="0.0031269660109013" flag="0"/>
-			<psa03 value="0.0103847237442741" flag="0"/>
-			<psa10 value="0.00766302935683669" flag="0"/>
-			<psa30 value="0.000294066876320684" flag="0"/>
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+	</station>
+	<station code="ATEI" name="ATEI" netid="HC" source="Seismological Network of Crete (HC)" insttype="" lat="35.5193" lon="24.0432" esm:processing="discarded" esm:quality="good">
+		<comp name="--.HNE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
 		</comp>
 	</station>
 	<station code="G0LD" name="G0LD" netid="HC" source="Seismological Network of Crete (HC)" insttype="" lat="35.4955" lon="24.0306" esm:processing="automatic (Paolucci et al 2011)" esm:quality="bad">
@@ -276,6 +253,29 @@
 		</comp>
 	</station>
 	<station code="RTH1" name="RTH1" netid="HI" source="ITSAK Strong Motion Network" insttype="" lat="35.365393" lon="24.471773" esm:processing="automatic (Paolucci et al 2011)" esm:quality="bad">
+		<comp name="--.HNE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+	</station>
+	<station code="KTHA" name="KTHA" netid="HL" source="National Observatory of Athens Seismic Network" insttype="" lat="36.2566" lon="23.0621" esm:processing="discarded" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0" flag="1"/>
 			<vel value="0" flag="1"/>
