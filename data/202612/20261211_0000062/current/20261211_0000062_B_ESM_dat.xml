@@ -1,27 +1,4 @@
-<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1796970041">
-	<station code="ESKT" name="ESKT" netid="KO" source="Bogazici University Kandilli Observatory And Earthquake Research Institute (KOERI)" insttype="" lat="39.5212" lon="30.8492" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HNE" depth="0.0">
-			<acc value="0.0162598681681691" flag="0"/>
-			<vel value="0.00912670195121086" flag="0"/>
-			<psa03 value="0.0414523111163407" flag="0"/>
-			<psa10 value="0.00779132019922538" flag="0"/>
-			<psa30 value="0.000487935083721302" flag="0"/>
-		</comp>
-		<comp name="--.HNN" depth="0.0">
-			<acc value="0.00793760595141341" flag="0"/>
-			<vel value="0.00639548573543576" flag="0"/>
-			<psa03 value="0.023978807228297" flag="0"/>
-			<psa10 value="0.0092183187933789" flag="0"/>
-			<psa30 value="0.00030627963848124" flag="0"/>
-		</comp>
-		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.00302349780527927" flag="0"/>
-			<vel value="0.00239387584533259" flag="0"/>
-			<psa03 value="0.00975909701311529" flag="0"/>
-			<psa10 value="0.0057012837758197" flag="0"/>
-			<psa30 value="0.000193866735948975" flag="0"/>
-		</comp>
-	</station>
+<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1797472241">
 	<station code="GOYN" name="GOYN" netid="KO" source="Bogazici University Kandilli Observatory And Earthquake Research Institute (KOERI)" insttype="" lat="40.3922" lon="30.7786" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.0111117503033615" flag="0"/>
@@ -112,6 +89,29 @@
 			<psa03 value="0.171865562333365" flag="0"/>
 			<psa10 value="0.0275672961980798" flag="0"/>
 			<psa30 value="0.00259230922776394" flag="0"/>
+		</comp>
+	</station>
+	<station code="ESKT" name="ESKT" netid="KO" source="Bogazici University Kandilli Observatory And Earthquake Research Institute (KOERI)" insttype="" lat="39.5212" lon="30.8492" esm:processing="discarded" esm:quality="good">
+		<comp name="--.HNE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
 		</comp>
 	</station>
 </stationlist>
