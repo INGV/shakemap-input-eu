@@ -1,4 +1,4 @@
-<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1798017628">
+<stationlist xmlns:esm="https://esm-db.eu/esmws/shakemap/1/" created="1798019428">
 	<station code="CBUL" name="CBUL" netid="2I" source="INGV temporary seismic network of Osservatorio Vesuviano (Mobile_Seismic_Network_OV)" insttype="" lat="40.831248" lon="14.162892" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="2.09944081184131" flag="0"/>
@@ -45,27 +45,27 @@
 			<psa30 value="0.037172195808874" flag="0"/>
 		</comp>
 	</station>
-	<station code="CPNB" name="CPNB" netid="2I" source="INGV temporary seismic network of Osservatorio Vesuviano (Mobile_Seismic_Network_OV)" insttype="" lat="40.80799" lon="14.159339" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CPNB" name="CPNB" netid="2I" source="INGV temporary seismic network of Osservatorio Vesuviano (Mobile_Seismic_Network_OV)" insttype="" lat="40.80799" lon="14.159339" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="5.29675938099084" flag="0"/>
-			<vel value="2.74406246813551" flag="0"/>
-			<psa03 value="12.9473870341819" flag="0"/>
-			<psa10 value="4.06914796108208" flag="0"/>
-			<psa30 value="0.487283480139096" flag="0"/>
+			<acc value="5.29722071083417" flag="0"/>
+			<vel value="2.73913863315533" flag="0"/>
+			<psa03 value="12.946488307979" flag="0"/>
+			<psa10 value="4.06967023568021" flag="0"/>
+			<psa30 value="0.492732001076868" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="4.24166040257193" flag="0"/>
-			<vel value="4.36365270915484" flag="0"/>
-			<psa03 value="9.57396089458937" flag="0"/>
-			<psa10 value="6.74733801802947" flag="0"/>
-			<psa30 value="0.409360451454205" flag="0"/>
+			<acc value="4.2425909387814" flag="0"/>
+			<vel value="4.37002702053961" flag="0"/>
+			<psa03 value="9.5723527880602" flag="0"/>
+			<psa10 value="6.74813007049906" flag="0"/>
+			<psa30 value="0.412940928643247" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="2.13142045578005" flag="0"/>
-			<vel value="1.36929747555629" flag="0"/>
-			<psa03 value="5.3391590264156" flag="0"/>
-			<psa10 value="2.94381589335543" flag="0"/>
-			<psa30 value="0.0889237040923145" flag="0"/>
+			<acc value="2.13130849855937" flag="0"/>
+			<vel value="1.36806211776463" flag="0"/>
+			<psa03 value="5.33909002184438" flag="0"/>
+			<psa10 value="2.9440739104478" flag="0"/>
+			<psa30 value="0.0892344580115699" flag="0"/>
 		</comp>
 	</station>
 	<station code="CREM" name="CREM" netid="2I" source="INGV temporary seismic network of Osservatorio Vesuviano (Mobile_Seismic_Network_OV)" insttype="" lat="40.823459" lon="14.128082" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
@@ -91,29 +91,6 @@
 			<psa30 value="0.331234956023553" flag="0"/>
 		</comp>
 	</station>
-	<station code="ATSA" name="ATSA" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="42.0683" lon="14.4433" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HNE" depth="0.0">
-			<acc value="0.00783391552258791" flag="0"/>
-			<vel value="0.00142356885981874" flag="0"/>
-			<psa03 value="0.00138255675687074" flag="0"/>
-			<psa10 value="0.000105683758842854" flag="0"/>
-			<psa30 value="1.16047449943819e-05" flag="0"/>
-		</comp>
-		<comp name="--.HNN" depth="0.0">
-			<acc value="0.0105249826123108" flag="0"/>
-			<vel value="0.00196665306417234" flag="0"/>
-			<psa03 value="0.0019523778706084" flag="0"/>
-			<psa10 value="0.000145560209055727" flag="0"/>
-			<psa30 value="1.59740708991129e-05" flag="0"/>
-		</comp>
-		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.00969870494915776" flag="0"/>
-			<vel value="0.00131839530645762" flag="0"/>
-			<psa03 value="0.00111457277703373" flag="0"/>
-			<psa10 value="8.80596714116815e-05" flag="0"/>
-			<psa30 value="9.71533597614052e-06" flag="0"/>
-		</comp>
-	</station>
 	<station code="BAIP" name="BAIP" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8183" lon="14.0705" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.200445994532761" flag="0"/>
@@ -137,73 +114,50 @@
 			<psa30 value="0.0200438994766366" flag="0"/>
 		</comp>
 	</station>
-	<station code="BAN" name="BAN" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8138" lon="14.1652" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="BAN" name="BAN" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8138" lon="14.1652" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="2.17414567198366" flag="0"/>
-			<vel value="1.10742609333102" flag="0"/>
-			<psa03 value="3.9391439489543" flag="0"/>
-			<psa10 value="0.860260428031418" flag="0"/>
-			<psa30 value="0.0976431217109391" flag="0"/>
+			<acc value="2.17410739869501" flag="0"/>
+			<vel value="1.10829146668179" flag="0"/>
+			<psa03 value="3.93908961202141" flag="0"/>
+			<psa10 value="0.860165681754942" flag="0"/>
+			<psa30 value="0.0975074193879928" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="2.21375433936501" flag="0"/>
-			<vel value="1.18980176147602" flag="0"/>
-			<psa03 value="2.54565263699379" flag="0"/>
-			<psa10 value="1.69057803249773" flag="0"/>
-			<psa30 value="0.20226963937092" flag="0"/>
+			<acc value="2.21385209809783" flag="0"/>
+			<vel value="1.18845208665674" flag="0"/>
+			<psa03 value="2.54595882394383" flag="0"/>
+			<psa10 value="1.69060251411951" flag="0"/>
+			<psa30 value="0.201983567086702" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="1.53703608404802" flag="0"/>
-			<vel value="0.982782032133232" flag="0"/>
-			<psa03 value="2.56250191984275" flag="0"/>
-			<psa10 value="2.16612693527866" flag="0"/>
-			<psa30 value="0.0773281292757244" flag="0"/>
+			<acc value="1.53708109969451" flag="0"/>
+			<vel value="0.982608369013445" flag="0"/>
+			<psa03 value="2.56243558211487" flag="0"/>
+			<psa10 value="2.16590156034868" flag="0"/>
+			<psa30 value="0.0772809661513989" flag="0"/>
 		</comp>
 	</station>
-	<station code="CML" name="CML" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.7469" lon="13.9012" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CML" name="CML" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.7469" lon="13.9012" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HGE" depth="0.0">
-			<acc value="0.0220705498991743" flag="0"/>
-			<vel value="0.0215959372591708" flag="0"/>
-			<psa03 value="0.0481881453531345" flag="0"/>
-			<psa10 value="0.0214369638436475" flag="0"/>
-			<psa30 value="0.00387167231262286" flag="0"/>
+			<acc value="0.0220705529082792" flag="0"/>
+			<vel value="0.0215964260661937" flag="0"/>
+			<psa03 value="0.0481881557704913" flag="0"/>
+			<psa10 value="0.0214378189002908" flag="0"/>
+			<psa30 value="0.00387111894263148" flag="0"/>
 		</comp>
 		<comp name="--.HGN" depth="0.0">
-			<acc value="0.0162561882933119" flag="0"/>
-			<vel value="0.0179452383082947" flag="0"/>
-			<psa03 value="0.0357033026685791" flag="0"/>
-			<psa10 value="0.0447837867060818" flag="0"/>
-			<psa30 value="0.0062611535206926" flag="0"/>
+			<acc value="0.0162562239080556" flag="0"/>
+			<vel value="0.0192145269022741" flag="0"/>
+			<psa03 value="0.0357033391293277" flag="0"/>
+			<psa10 value="0.0447838354593115" flag="0"/>
+			<psa30 value="0.0062613293656748" flag="0"/>
 		</comp>
 		<comp name="--.HGZ" depth="0.0">
-			<acc value="0.0109948628872405" flag="0"/>
-			<vel value="0.00608546132026024" flag="0"/>
-			<psa03 value="0.0433749593156814" flag="0"/>
-			<psa10 value="0.00886795933378417" flag="0"/>
-			<psa30 value="0.00174562074297383" flag="0"/>
-		</comp>
-	</station>
-	<station code="LTA" name="LTA" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="41.4725" lon="12.9068" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HGE" depth="0.0">
-			<acc value="0.106176110779635" flag="0"/>
-			<vel value="0.00995203179345169" flag="0"/>
-			<psa03 value="0.00515413082389275" flag="0"/>
-			<psa10 value="0.00161745214826678" flag="0"/>
-			<psa30 value="0.000535657359671208" flag="0"/>
-		</comp>
-		<comp name="--.HGN" depth="0.0">
-			<acc value="0.118302526144603" flag="0"/>
-			<vel value="0.00989471227420672" flag="0"/>
-			<psa03 value="0.00467667829656853" flag="0"/>
-			<psa10 value="0.00155913168325969" flag="0"/>
-			<psa30 value="0.000671295042918715" flag="0"/>
-		</comp>
-		<comp name="--.HGZ" depth="0.0">
-			<acc value="0.0542434568843736" flag="0"/>
-			<vel value="0.00427613631082393" flag="0"/>
-			<psa03 value="0.00279074542006281" flag="0"/>
-			<psa10 value="0.00118323209425674" flag="0"/>
-			<psa30 value="0.000416636167809706" flag="0"/>
+			<acc value="0.0109948788744371" flag="0"/>
+			<vel value="0.00791556760792942" flag="0"/>
+			<psa03 value="0.0433749749417165" flag="0"/>
+			<psa10 value="0.00886730304030795" flag="0"/>
+			<psa30 value="0.00195022606790578" flag="0"/>
 		</comp>
 	</station>
 	<station code="NAAG" name="NAAG" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8334" lon="14.1657" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
@@ -321,73 +275,73 @@
 			<psa30 value="0.0387988869025089" flag="0"/>
 		</comp>
 	</station>
-	<station code="POZM" name="POZM" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8239" lon="14.1435" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="POZM" name="POZM" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8239" lon="14.1435" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="6.94989929932891" flag="0"/>
-			<vel value="5.189487009594" flag="0"/>
-			<psa03 value="15.1772107490596" flag="0"/>
-			<psa10 value="3.54987548182878" flag="0"/>
-			<psa30 value="0.421702549057599" flag="0"/>
+			<acc value="6.96967458671359" flag="0"/>
+			<vel value="5.32129827435108" flag="0"/>
+			<psa03 value="15.1554133050859" flag="0"/>
+			<psa10 value="3.57717345018522" flag="0"/>
+			<psa30 value="0.427846316052011" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="5.21303102968853" flag="0"/>
-			<vel value="1.61651620019619" flag="0"/>
-			<psa03 value="5.94352972967526" flag="0"/>
-			<psa10 value="1.36294300828532" flag="0"/>
-			<psa30 value="0.161051135513996" flag="0"/>
+			<acc value="5.21726587957483" flag="0"/>
+			<vel value="1.6993005527295" flag="0"/>
+			<psa03 value="5.93623191289738" flag="0"/>
+			<psa10 value="1.36286812332456" flag="0"/>
+			<psa30 value="0.182992282340625" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="4.12238050160683" flag="0"/>
-			<vel value="2.731237064272" flag="0"/>
-			<psa03 value="6.05776263037764" flag="0"/>
-			<psa10 value="3.22241170896094" flag="0"/>
-			<psa30 value="0.185425163507063" flag="0"/>
+			<acc value="4.11687263891396" flag="0"/>
+			<vel value="2.75597603453827" flag="0"/>
+			<psa03 value="6.06633519826819" flag="0"/>
+			<psa10 value="3.22506772490896" flag="0"/>
+			<psa30 value="0.199937458208697" flag="0"/>
 		</comp>
 	</station>
-	<station code="POZS" name="POZS" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8288" lon="14.13" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="POZS" name="POZS" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8288" lon="14.13" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="11.5653377785409" flag="0"/>
-			<vel value="3.0072395903947" flag="0"/>
-			<psa03 value="10.7333757001301" flag="0"/>
-			<psa10 value="1.92311227675019" flag="0"/>
-			<psa30 value="0.144796925419016" flag="0"/>
+			<acc value="11.5693884791396" flag="0"/>
+			<vel value="3.00373960259769" flag="0"/>
+			<psa03 value="10.733915069194" flag="0"/>
+			<psa10 value="1.92309703574055" flag="0"/>
+			<psa30 value="0.144416140193863" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="19.9044526310924" flag="0"/>
-			<vel value="4.38447112278968" flag="0"/>
-			<psa03 value="15.1152586450367" flag="0"/>
-			<psa10 value="2.77114077447625" flag="0"/>
-			<psa30 value="0.197654453637516" flag="0"/>
+			<acc value="19.9096054887951" flag="0"/>
+			<vel value="4.41120884909119" flag="0"/>
+			<psa03 value="15.1161933736246" flag="0"/>
+			<psa10 value="2.77204779456188" flag="0"/>
+			<psa30 value="0.198753593116779" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="10.4745014674844" flag="0"/>
-			<vel value="3.11539159642594" flag="0"/>
-			<psa03 value="6.51579763961575" flag="0"/>
-			<psa10 value="2.62807833729191" flag="0"/>
-			<psa30 value="0.22781330484673" flag="0"/>
+			<acc value="10.478240956418" flag="0"/>
+			<vel value="3.10146639698275" flag="0"/>
+			<psa03 value="6.51636301040212" flag="0"/>
+			<psa10 value="2.62857204999795" flag="0"/>
+			<psa30 value="0.226834866696671" flag="0"/>
 		</comp>
 	</station>
-	<station code="POZT" name="POZT" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8208" lon="14.121" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="POZT" name="POZT" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8208" lon="14.121" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="2.27528709137061" flag="0"/>
-			<vel value="1.77365507387719" flag="0"/>
-			<psa03 value="5.81787940595797" flag="0"/>
-			<psa10 value="1.92950450020362" flag="0"/>
-			<psa30 value="0.119497289442297" flag="0"/>
+			<acc value="2.27218135346208" flag="0"/>
+			<vel value="1.76705088271057" flag="0"/>
+			<psa03 value="5.8212956322662" flag="0"/>
+			<psa10 value="1.93524436044119" flag="0"/>
+			<psa30 value="0.127366664083079" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="2.01306972840028" flag="0"/>
-			<vel value="1.54289988162548" flag="0"/>
-			<psa03 value="4.07247311469052" flag="0"/>
-			<psa10 value="1.86605653708745" flag="0"/>
-			<psa30 value="0.200770100033799" flag="0"/>
+			<acc value="2.00938343604926" flag="0"/>
+			<vel value="1.57180758422107" flag="0"/>
+			<psa03 value="4.08302548039963" flag="0"/>
+			<psa10 value="1.86662273459526" flag="0"/>
+			<psa30 value="0.212758467537643" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="1.60323761399115" flag="0"/>
-			<vel value="0.708260793036609" flag="0"/>
-			<psa03 value="1.90125011515594" flag="0"/>
-			<psa10 value="0.862032885448023" flag="0"/>
-			<psa30 value="0.140065425313688" flag="0"/>
+			<acc value="1.60668109048023" flag="0"/>
+			<vel value="0.719569058848497" flag="0"/>
+			<psa03 value="1.90120244533139" flag="0"/>
+			<psa10 value="0.863982414594761" flag="0"/>
+			<psa30 value="0.146298384883337" flag="0"/>
 		</comp>
 	</station>
 	<station code="POZU" name="POZU" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.8558" lon="14.1208" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
@@ -413,53 +367,30 @@
 			<psa30 value="0.0563774813981229" flag="0"/>
 		</comp>
 	</station>
-	<station code="STG" name="STG" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="41.5656" lon="14.2311" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
-		<comp name="--.HGE" depth="0.0">
-			<acc value="0.000818594821600739" flag="0"/>
-			<vel value="0.00117437613429719" flag="0"/>
-			<psa03 value="0.00107250635101654" flag="0"/>
-			<psa10 value="0.00322460166090951" flag="0"/>
-			<psa30 value="0.000101444571767515" flag="0"/>
-		</comp>
-		<comp name="--.HGN" depth="0.0">
-			<acc value="0.000859504588720708" flag="0"/>
-			<vel value="0.000991544773864426" flag="0"/>
-			<psa03 value="0.00127390323749374" flag="0"/>
-			<psa10 value="0.00270646686827237" flag="0"/>
-			<psa30 value="0.00014021534326585" flag="0"/>
-		</comp>
-		<comp name="--.HGZ" depth="0.0">
-			<acc value="0.000694475929980425" flag="0"/>
-			<vel value="0.00083742624931193" flag="0"/>
-			<psa03 value="0.000851303058061076" flag="0"/>
-			<psa10 value="0.00204531072617274" flag="0"/>
-			<psa30 value="0.000113041681164931" flag="0"/>
-		</comp>
-	</station>
-	<station code="CAAM" name="CAAM" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.820065" lon="14.142049" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CAAM" name="CAAM" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.820065" lon="14.142049" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="2.67490579054734" flag="0"/>
-			<vel value="1.66629924403975" flag="0"/>
-			<psa03 value="2.81929243095385" flag="0"/>
-			<psa10 value="2.49162161770393" flag="0"/>
-			<psa30 value="0.14593298734421" flag="0"/>
+			<acc value="2.68349496036782" flag="0"/>
+			<vel value="1.70525883589654" flag="0"/>
+			<psa03 value="2.81843204062388" flag="0"/>
+			<psa10 value="2.49174210568567" flag="0"/>
+			<psa30 value="0.140624849039431" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="2.92614416050497" flag="0"/>
-			<vel value="2.02938421395845" flag="0"/>
-			<psa03 value="3.96143975927565" flag="0"/>
-			<psa10 value="2.59936979549191" flag="0"/>
-			<psa30 value="0.393921215347252" flag="0"/>
+			<acc value="2.93784812177953" flag="0"/>
+			<vel value="2.06788183521696" flag="0"/>
+			<psa03 value="3.95713314064997" flag="0"/>
+			<psa10 value="2.60551156235382" flag="0"/>
+			<psa30 value="0.420173727780693" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="2.72603298035961" flag="0"/>
-			<vel value="1.96121189107939" flag="0"/>
-			<psa03 value="3.32670704468174" flag="0"/>
-			<psa10 value="1.84121873170474" flag="0"/>
-			<psa30 value="0.167300829525553" flag="0"/>
+			<acc value="2.72424995263074" flag="0"/>
+			<vel value="1.98393194419573" flag="0"/>
+			<psa03 value="3.32420754576888" flag="0"/>
+			<psa10 value="1.84494113829591" flag="0"/>
+			<psa30 value="0.176448182159439" flag="0"/>
 		</comp>
 	</station>
-	<station code="CAWE" name="CAWE" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.840542" lon="14.139303" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CAWE" name="CAWE" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.840542" lon="14.139303" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="3.52332417498278" flag="0"/>
 			<vel value="2.05759164519976" flag="0"/>
@@ -505,7 +436,7 @@
 			<psa30 value="0.0418555893940474" flag="0"/>
 		</comp>
 	</station>
-	<station code="CFMN" name="CFMN" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.832942" lon="14.090403" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CFMN" name="CFMN" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.832942" lon="14.090403" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="1.02401721229126" flag="0"/>
 			<vel value="0.393591657752786" flag="0"/>
@@ -528,27 +459,27 @@
 			<psa30 value="0.0443121621299349" flag="0"/>
 		</comp>
 	</station>
-	<station code="CGN1" name="CGN1" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.822128" lon="14.16215" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CGN1" name="CGN1" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.822128" lon="14.16215" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="1.72565179410958" flag="0"/>
-			<vel value="0.803286457133659" flag="0"/>
-			<psa03 value="2.75183629564927" flag="0"/>
-			<psa10 value="0.874630239960935" flag="0"/>
-			<psa30 value="0.0570144435937424" flag="0"/>
+			<acc value="1.72683352248111" flag="0"/>
+			<vel value="0.811779732295287" flag="0"/>
+			<psa03 value="2.7528331950223" flag="0"/>
+			<psa10 value="0.875661048246925" flag="0"/>
+			<psa30 value="0.0601726928122532" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="1.03587659327171" flag="0"/>
-			<vel value="0.757068878898734" flag="0"/>
-			<psa03 value="1.50709217079322" flag="0"/>
-			<psa10 value="0.748314072134744" flag="0"/>
-			<psa30 value="0.139563485395965" flag="0"/>
+			<acc value="1.03761784728956" flag="0"/>
+			<vel value="0.774860909673336" flag="0"/>
+			<psa03 value="1.50823291302846" flag="0"/>
+			<psa10 value="0.751603670054461" flag="0"/>
+			<psa30 value="0.148795723653107" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.955379698175035" flag="0"/>
-			<vel value="0.639796157838169" flag="0"/>
-			<psa03 value="2.03540150202694" flag="0"/>
-			<psa10 value="1.2217457346589" flag="0"/>
-			<psa30 value="0.0358446178633505" flag="0"/>
+			<acc value="0.955439874766468" flag="0"/>
+			<vel value="0.638833203000427" flag="0"/>
+			<psa03 value="2.03551150931439" flag="0"/>
+			<psa10 value="1.22365734129346" flag="0"/>
+			<psa30 value="0.0363442409609287" flag="0"/>
 		</comp>
 	</station>
 	<station code="CGN2" name="CGN2" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.82082665" lon="14.16818864" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
@@ -597,7 +528,7 @@
 			<psa30 value="0.0167596019080412" flag="0"/>
 		</comp>
 	</station>
-	<station code="CMIS" name="CMIS" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.778122" lon="14.088917" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CMIS" name="CMIS" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.778122" lon="14.088917" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.599799913665638" flag="0"/>
 			<vel value="0.470090256571835" flag="0"/>
@@ -620,7 +551,7 @@
 			<psa30 value="0.0353253934672825" flag="0"/>
 		</comp>
 	</station>
-	<station code="CNIS" name="CNIS" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.79817" lon="14.163176" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CNIS" name="CNIS" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.79817" lon="14.163176" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0.464241266432634" flag="0"/>
 			<vel value="0.355018638820494" flag="0"/>
@@ -666,27 +597,27 @@
 			<psa30 value="0.119960800147606" flag="0"/>
 		</comp>
 	</station>
-	<station code="CPOZ" name="CPOZ" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.821072" lon="14.11911" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CPOZ" name="CPOZ" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.821072" lon="14.11911" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="2.04733855443932" flag="0"/>
-			<vel value="1.43385812300894" flag="0"/>
-			<psa03 value="2.70189815415915" flag="0"/>
-			<psa10 value="2.04010058665157" flag="0"/>
-			<psa30 value="0.116262901846659" flag="0"/>
+			<acc value="2.05052640542343" flag="0"/>
+			<vel value="1.4268206582212" flag="0"/>
+			<psa03 value="2.70074141086392" flag="0"/>
+			<psa10 value="2.04580744470291" flag="0"/>
+			<psa30 value="0.122443684626517" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="1.64688322522451" flag="0"/>
-			<vel value="1.33031636955045" flag="0"/>
-			<psa03 value="2.5271980811367" flag="0"/>
-			<psa10 value="1.52813491143819" flag="0"/>
-			<psa30 value="0.188244723622416" flag="0"/>
+			<acc value="1.6560977196084" flag="0"/>
+			<vel value="1.35023829677653" flag="0"/>
+			<psa03 value="2.52541879660116" flag="0"/>
+			<psa10 value="1.54012298558926" flag="0"/>
+			<psa30 value="0.20296344533216" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="0.971699696581401" flag="0"/>
-			<vel value="0.787939654135958" flag="0"/>
-			<psa03 value="2.48135637768216" flag="0"/>
-			<psa10 value="0.834595767873638" flag="0"/>
-			<psa30 value="0.123530383281637" flag="0"/>
+			<acc value="0.974159348948875" flag="0"/>
+			<vel value="0.797414576774703" flag="0"/>
+			<psa03 value="2.48357869156621" flag="0"/>
+			<psa10 value="0.836002561066783" flag="0"/>
+			<psa30 value="0.128452055984966" flag="0"/>
 		</comp>
 	</station>
 	<station code="CQUE" name="CQUE" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.885339" lon="14.155411" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
@@ -758,27 +689,27 @@
 			<psa30 value="0.150902769901247" flag="0"/>
 		</comp>
 	</station>
-	<station code="CSTH" name="CSTH" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.829447" lon="14.149329" esm:processing="automatic (Paolucci et al 2011)" esm:quality="good">
+	<station code="CSTH" name="CSTH" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.829447" lon="14.149329" esm:processing="manual (Paolucci et al 2011)" esm:quality="good">
 		<comp name="--.HNE" depth="0.0">
-			<acc value="8.68247485280465" flag="0"/>
-			<vel value="2.13301693230409" flag="0"/>
-			<psa03 value="6.13400101412974" flag="0"/>
-			<psa10 value="1.83949193731309" flag="0"/>
-			<psa30 value="0.170452931670183" flag="0"/>
+			<acc value="8.68247963995369" flag="0"/>
+			<vel value="2.13295939486447" flag="0"/>
+			<psa03 value="6.13399501373224" flag="0"/>
+			<psa10 value="1.83949229733694" flag="0"/>
+			<psa30 value="0.17064021074317" flag="0"/>
 		</comp>
 		<comp name="--.HNN" depth="0.0">
-			<acc value="20.1995521874506" flag="0"/>
-			<vel value="3.06645042125657" flag="0"/>
-			<psa03 value="7.47058088932021" flag="0"/>
-			<psa10 value="0.639985655908817" flag="0"/>
-			<psa30 value="0.0570038762270395" flag="0"/>
+			<acc value="20.1995469363184" flag="0"/>
+			<vel value="3.06619184073698" flag="0"/>
+			<psa03 value="7.47057555563354" flag="0"/>
+			<psa10 value="0.639990636238739" flag="0"/>
+			<psa30 value="0.0562920224035506" flag="0"/>
 		</comp>
 		<comp name="--.HNZ" depth="0.0">
-			<acc value="11.6602855085368" flag="0"/>
-			<vel value="1.98930327565098" flag="0"/>
-			<psa03 value="5.23595918993291" flag="0"/>
-			<psa10 value="1.46772314945544" flag="0"/>
-			<psa30 value="0.0664613760733226" flag="0"/>
+			<acc value="11.6602762384073" flag="0"/>
+			<vel value="1.98938292724138" flag="0"/>
+			<psa03 value="5.23595152275833" flag="0"/>
+			<psa10 value="1.46771522893074" flag="0"/>
+			<psa30 value="0.0661346877651589" flag="0"/>
 		</comp>
 	</station>
 	<station code="CUMA" name="CUMA" netid="IV" source="Italian National Seismic Network (INSN)" insttype="" lat="40.847875" lon="14.05338" esm:processing="automatic (Paolucci et al 2011)" esm:quality="best">
@@ -1211,6 +1142,29 @@
 			<psa30 value="0" flag="1"/>
 		</comp>
 		<comp name="--.HGZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+	</station>
+	<station code="ATSA" name="ATSA" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="42.0683" lon="14.4433" esm:processing="discarded" esm:quality="good">
+		<comp name="--.HNE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HNZ" depth="0.0">
 			<acc value="0" flag="1"/>
 			<vel value="0" flag="1"/>
 			<psa03 value="0" flag="1"/>
@@ -2552,6 +2506,29 @@
 			<psa30 value="0" flag="1"/>
 		</comp>
 	</station>
+	<station code="LTA" name="LTA" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="41.4725" lon="12.9068" esm:processing="discarded" esm:quality="good">
+		<comp name="--.HGE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HGN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HGZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+	</station>
 	<station code="LVN1" name="LVN1" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="40.7842" lon="15.3046" esm:processing="automatic (Paolucci et al 2011)" esm:quality="bad">
 		<comp name="--.HNE" depth="0.0">
 			<acc value="0" flag="1"/>
@@ -3818,6 +3795,29 @@
 		</comp>
 	</station>
 	<station code="SSV" name="SSV" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="41.6811" lon="15.3857" esm:processing="automatic (Paolucci et al 2011)" esm:quality="bad">
+		<comp name="--.HGE" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HGN" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+		<comp name="--.HGZ" depth="0.0">
+			<acc value="0" flag="1"/>
+			<vel value="0" flag="1"/>
+			<psa03 value="0" flag="1"/>
+			<psa10 value="0" flag="1"/>
+			<psa30 value="0" flag="1"/>
+		</comp>
+	</station>
+	<station code="STG" name="STG" netid="IT" source="Italian Strong Motion Network (RAN)" insttype="" lat="41.5656" lon="14.2311" esm:processing="discarded" esm:quality="good">
 		<comp name="--.HGE" depth="0.0">
 			<acc value="0" flag="1"/>
 			<vel value="0" flag="1"/>
